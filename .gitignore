@@ -6,5 +6,6 @@
 .vscode/
 
 data/
+artifact/
 indoBERT_checkpoints/
 indoBERT_MTL/
