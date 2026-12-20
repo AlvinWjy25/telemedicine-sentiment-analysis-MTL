@@ -9,3 +9,7 @@ data/
 artifact/
 indoBERT_checkpoints/
 indoBERT_MTL/
+
+/Tickets
+change.md
+questions.md
