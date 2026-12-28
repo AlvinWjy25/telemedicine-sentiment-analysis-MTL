@@ -64,9 +64,9 @@ DEFAULT_NORM_DICT = {
     'fast': 'cepat', 'aktf': 'aktif',
     # Prepositions and conjunctions
     'd': 'di', 'yg': 'yang', 'dg': 'dengan', 'dgn': 'dengan', 'utk': 'untuk',
-    'tp': 'tapi', 'jg': 'juga', 'trs': 'terus', 'dr': 'dari', 'dri': 'dari', 'sm': 'sama',
+    'tp': 'tapi', 'jg': 'juga', 'trs': 'terus', 'dri': 'dari', 'sm': 'sama',
     'klo': 'kalau', 'klau': 'kalau', 'kalo': 'kalau', 'krn': 'karena', 'karna': 'karena',
-    'jk': 'jika', 'pdhl': 'padahal',
+    'pdhl': 'padahal',
     # Adverbs, time and quantity
     'sdh': 'sudah', 'udh': 'sudah', 'udah': 'sudah', 'blm': 'belum',
     'aja': 'saja', 'bgt': 'banget', 'bgs': 'bagus', 'dpt': 'dapat',
@@ -79,14 +79,14 @@ DEFAULT_NORM_DICT = {
     # Communication and particles
     'sy': 'saya', 'tlng': 'tolong', 'tlg': 'tolong',
     'lbih': 'lebih', 'lbh': 'lebih', 'jwbany': 'jawabannya', 'jwb': 'jawab',
-    'krja': 'kerja', 'yaudh': 'ya sudah', 'si': 'sih', 'ko': 'kok',
+    'si': 'sih', 'ko': 'kok',
     # Gratitude and satisfaction
     'makasih': 'terima kasih', 'trims': 'terima kasih', 'tks': 'terima kasih',
-    'thx': 'terima kasih', 'ty': 'terima kasih', 'trimakasih': 'terima kasih',
+    'thx': 'terima kasih', 'trimakasih': 'terima kasih',
     'terimakasih': 'terima kasih', 'mantul': 'mantap betul', 'goodjob': 'good job',
     # Elongated and colloquial variants
     'baiik': 'baik', 'siip': 'sip', 'sipp': 'sip',
-    'ok': 'oke', 'okee': 'oke', 'okey': 'oke', 'okeyy': 'oke', 'okeh': 'oke',
+    'ok': 'oke', 'okee': 'oke', 'okey': 'oke', 'okeh': 'oke',
     'sanga': 'sangat',
 }
 
